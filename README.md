@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Diego Guzmán — Software engineering" src="./assets/header-light.svg" width="100%">
-</picture>
-
 I’m a full-stack developer and co-founder of [PuroCode](https://www.purocode.com/) in Concepción, Chile. I build and maintain web applications and SaaS products, from understanding how a team works to designing the data model, testing critical workflows, and shipping the application.
 
 I defended my final project for the Computer Science and Informatics Engineering program (*Ingeniería de Ejecución en Computación e Informática*) at Universidad del Bío-Bío in December 2026. Administrative confirmation of the degree is pending.
