@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 98" width="640" height="98" role="img" aria-labelledby="title description">
+  <title id="title">Puragenda booking flow</title>
+  <desc id="description">Request, availability check, and reservation.</desc>
+  <style>
+    .label { fill: #253d4d; }
+    .track { stroke: #b7c8ce; }
+    .marker { fill: #236c65; }
+    .pulse { fill: #2d8176; opacity: 0; animation: book 3.8s ease-in-out 0.45s 2; }
+    @keyframes book {
+      0% { opacity: 0; transform: translateX(0); }
+      13% { opacity: 1; }
+      43%, 55% { transform: translateX(230px); }
+      85% { opacity: 1; transform: translateX(460px); }
+      100% { opacity: 0; transform: translateX(460px); }
+    }
+    @media (prefers-color-scheme: dark) {
+      .label { fill: #ccdae2; }
+      .track { stroke: #45616e; }
+      .marker { fill: #8bcfc2; }
+      .pulse { fill: #b2f4de; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <path class="track" d="M89 26H551" stroke-width="2"/>
+  <g class="marker">
+    <circle cx="90" cy="26" r="5"/>
+    <circle cx="320" cy="26" r="5"/>
+    <circle cx="550" cy="26" r="5"/>
+  </g>
+  <circle class="pulse" cx="90" cy="26" r="8"/>
+  <g class="label" font-family="system-ui, sans-serif" font-size="24" font-weight="590" text-anchor="middle">
+    <text x="90" y="72">Request</text>
+    <text x="320" y="72">Availability</text>
+    <text x="550" y="72">Reservation</text>
+  </g>
+</svg>

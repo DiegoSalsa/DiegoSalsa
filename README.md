@@ -1,6 +1,14 @@
-I’m a full-stack developer and co-founder of [PuroCode](https://www.purocode.com/) in Concepción, Chile. I build and maintain web applications and SaaS products, from understanding how a team works to designing the data model, testing critical workflows, and shipping the application.
+# Diego Guzmán
 
-I defended my final project for the Computer Science and Informatics Engineering program (*Ingeniería de Ejecución en Computación e Informática*) at Universidad del Bío-Bío in December 2026. Administrative confirmation of the degree is pending.
+**Full-stack developer · Co-founder of [PuroCode](https://www.purocode.com/) · Concepción, Chile**
+
+I build software around the work people already do. That has meant bringing sales and inventory together for an optical retailer, handling bookings and deposits for service businesses, and giving neighborhood associations a way to manage dues and treasury records.
+
+I work across product requirements, data modeling, application development, and production support.
+
+## Core stack
+
+<img src="./assets/core-stack.svg" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, and Docker" width="640">
 
 ## Selected work
 
@@ -11,9 +19,17 @@ I defended my final project for the Computer Science and Informatics Engineering
 
 ## Engineering focus
 
-- **Web and APIs:** TypeScript, JavaScript, React, Next.js, and Node.js.
-- **Data and access:** PostgreSQL, SQL, Prisma, Supabase, multi-tenant data models, and authorization.
-- **Delivery:** Git, GitHub Actions, Docker, automated tests, and production support.
+- **Product workflows** — Reservations, point of sale, and back-office tools with external integrations.
+- **Data and access** — PostgreSQL, Prisma, Supabase, multi-tenant data models, and authorization.
+- **Delivery** — Docker, GitHub Actions, and automated tests for critical workflows.
+
+In Puragenda, the booking service checks availability before it records a reservation.
+
+<img src="./assets/booking-flow.svg" alt="A booking request passes through an availability check before a reservation is saved" width="640">
+
+## Education
+
+I defended my final project for the Computer Science and Informatics Engineering program (*Ingeniería de Ejecución en Computación e Informática*) at Universidad del Bío-Bío in December 2026. Administrative confirmation of the degree is pending.
 
 ## Contact
 
