@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="640" height="120" role="img" aria-labelledby="title desc">
+  <title id="title">JuntAPP</title>
+  <desc id="desc">Membership, dues, and treasury. A ledger receives an entry from a member.</desc>
+  <style>
+    svg { --paper: #f0faf6; --line: #cde9de; --title: #17473c; --text: #4a6c61; --ink: #31836e; --soft: #dff2e9; --shine: #39a98a; }
+    .entry { opacity: 0; animation: record 3.5s ease-in-out .6s 1; }
+    @keyframes record {
+      0%, 15% { opacity: 0; transform: translateX(0); }
+      34% { opacity: 1; }
+      70% { opacity: 1; transform: translateX(26px); }
+      100% { opacity: 0; transform: translateX(26px); }
+    }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #122821; --line: #2d5446; --title: #e4fff4; --text: #afd2c4; --ink: #8ce1c7; --soft: #1b392f; --shine: #a7f6db; }
+    }
+    @media (prefers-reduced-motion: reduce) { .entry { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="638" height="118" rx="18" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="26" y="53" fill="var(--title)" font-size="36" font-weight="700">JuntAPP</text>
+    <text x="27" y="86" fill="var(--text)" font-size="24">Membership, dues &amp; treasury</text>
+  </g>
+  <ellipse cx="507" cy="61" rx="63" ry="42" fill="var(--soft)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="467" cy="53" r="7"/>
+    <path d="M455 74q0-10 12-10t12 10m0-14h23"/>
+    <rect x="502" y="33" width="53" height="56" rx="7"/>
+    <path d="M514 47h28m-28 11h17m-17 11h14m-14 10h10m10-4 3 3 6-6"/>
+    <path d="M600 60h17m-6-6 6 6-6 6" stroke-width="2"/>
+  </g>
+  <circle class="entry" cx="478" cy="60" r="4" fill="var(--shine)"/>
+</svg>

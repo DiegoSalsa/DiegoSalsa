@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="640" height="120" role="img" aria-labelledby="title desc">
+  <title id="title">Puragenda</title>
+  <desc id="desc">Online booking and payments. A calendar highlights a confirmed slot.</desc>
+  <style>
+    svg { --paper: #f3f7ff; --line: #d4e1fa; --title: #19365d; --text: #4e6080; --ink: #3265b2; --soft: #e1ebff; --shine: #5c87ed; }
+    .selection {
+      opacity: .21;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: reserve 3.6s ease-in-out .4s 1;
+    }
+    @keyframes reserve {
+      0%, 100% { opacity: .21; transform: scale(1); }
+      38% { opacity: .7; transform: scale(1.35); }
+      63% { opacity: .46; transform: scale(.95); }
+    }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #151f33; --line: #30496e; --title: #eff5ff; --text: #b8c9e7; --ink: #a7c5ff; --soft: #202f4e; --shine: #86aaff; }
+    }
+    @media (prefers-reduced-motion: reduce) { .selection { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="638" height="118" rx="18" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="26" y="53" fill="var(--title)" font-size="36" font-weight="700">Puragenda</text>
+    <text x="27" y="86" fill="var(--text)" font-size="24">Online booking &amp; payments</text>
+  </g>
+  <ellipse cx="507" cy="61" rx="63" ry="42" fill="var(--soft)"/>
+  <g fill="none" stroke="var(--ink)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="471" y="34" width="71" height="56" rx="9"/>
+    <path d="M471 50h71m-53-23v14m35-14v14m-41 21h5m13 0h5m16 0h5m-44 12h5m13 0h5m16 0h5"/>
+    <path d="M600 60h17m-6-6 6 6-6 6" stroke-width="2"/>
+  </g>
+  <circle class="selection" cx="547" cy="78" r="17" fill="var(--shine)"/>
+  <circle cx="547" cy="78" r="12" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.2"/>
+  <path d="m542 78 3 3 6-6" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

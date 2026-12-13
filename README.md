@@ -12,10 +12,15 @@ I work across product requirements, data modeling, application development, and 
 
 ## Selected work
 
-- **[Óptica Stylo](./work/optica-stylo.md)** — A commercial and clinical management platform that connects e-commerce, point of sale, inventory, scheduling, and optical prescriptions.
-- **[Puragenda](./work/puragenda.md)** — Multi-tenant scheduling SaaS with online booking, deposits, reminders, and calendar synchronization. [Live product](https://www.puragenda.cl/)
-- **[JuntAPP](./work/juntapp.md)** — Community management software for member records, dues, and treasury, with role-based access for each organization. [Live product](https://www.juntapp.cl/)
-- **[PuroCode](./work/purocode.md)** — Client software, e-commerce, and cloud deployments. [Company portfolio](https://www.purocode.com/)
+[![Óptica Stylo · Retail and clinical operations](./assets/project-optica.svg)](./work/optica-stylo.md)
+
+[![Puragenda · Online booking and payments](./assets/project-puragenda.svg)](./work/puragenda.md)
+
+[![JuntAPP · Membership, dues, and treasury](./assets/project-juntapp.svg)](./work/juntapp.md)
+
+[![PuroCode · Web products and client software](./assets/project-purocode.svg)](./work/purocode.md)
+
+Live sites · [Puragenda](https://www.puragenda.cl/) · [JuntAPP](https://www.juntapp.cl/) · [PuroCode](https://www.purocode.com/)
 
 ## Engineering focus
 

@@ -1,5 +1,5 @@
 # Profile graphics
 
-The technology marks in `core-stack.svg` come from [Simple Icons](https://github.com/simple-icons/simple-icons). Product marks identify their respective projects and remain subject to their owners’ brand guidelines.
+The technology marks in `core-stack.svg` come from [Simple Icons](https://github.com/simple-icons/simple-icons). The logos move briefly in sequence while the labels stay in place.
 
-`booking-flow.svg` illustrates the public booking workflow in Puragenda. Its animation stops after two passes and is disabled when reduced motion is preferred.
+The four `project-*.svg` cards link to their case studies. Each has an original illustration inspired by a product workflow. `booking-flow.svg` traces Puragenda’s public booking workflow. Every graphic adapts to the color scheme and retains a static illustration with reduced motion enabled.

@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 98" width="640" height="98" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 112" width="640" height="112" role="img" aria-labelledby="title description">
   <title id="title">Puragenda booking flow</title>
   <desc id="description">Request, availability check, and reservation.</desc>
   <style>
     .label { fill: #253d4d; }
-    .track { stroke: #b7c8ce; }
-    .marker { fill: #236c65; }
-    .pulse { fill: #2d8176; opacity: 0; animation: book 3.8s ease-in-out 0.45s 2; }
+    .track { stroke: #bbd0d9; }
+    .icon { stroke: #236c65; }
+    .disc { fill: #e7f5f0; stroke: #c2e5db; }
+    .pulse { fill: #2d8176; opacity: 0; animation: book 3.8s ease-in-out .2s 1; }
+    .check { opacity: .63; animation: confirm 3.8s ease-in-out .2s 1; }
     @keyframes book {
       0% { opacity: 0; transform: translateX(0); }
       13% { opacity: 1; }
@@ -13,24 +15,35 @@
       85% { opacity: 1; transform: translateX(460px); }
       100% { opacity: 0; transform: translateX(460px); }
     }
+    @keyframes confirm {
+      0%, 68%, 100% { opacity: .63; }
+      80%, 93% { opacity: 1; }
+    }
     @media (prefers-color-scheme: dark) {
       .label { fill: #ccdae2; }
       .track { stroke: #45616e; }
-      .marker { fill: #8bcfc2; }
+      .icon { stroke: #8bcfc2; }
+      .disc { fill: #18332f; stroke: #355c56; }
       .pulse { fill: #b2f4de; }
     }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .check { animation: none; } }
   </style>
-  <path class="track" d="M89 26H551" stroke-width="2"/>
-  <g class="marker">
-    <circle cx="90" cy="26" r="5"/>
-    <circle cx="320" cy="26" r="5"/>
-    <circle cx="550" cy="26" r="5"/>
+  <path class="track" d="M90 42H550" stroke-width="2"/>
+  <circle class="pulse" cx="90" cy="42" r="5"/>
+  <g class="disc" stroke-width="1.5">
+    <circle cx="90" cy="42" r="25"/>
+    <circle cx="320" cy="42" r="25"/>
+    <circle cx="550" cy="42" r="25"/>
   </g>
-  <circle class="pulse" cx="90" cy="26" r="8"/>
+  <g class="icon" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M81 39h16m-5-5 5 5-5 5m7 2h-16m5-5-5 5 5 5"/>
+    <rect x="310" y="35" width="20" height="16" rx="3"/>
+    <path d="M310 40h20m-14-8v6m8-6v6"/>
+    <path class="check" d="m542 42 5 5 11-11" stroke-width="3"/>
+  </g>
   <g class="label" font-family="system-ui, sans-serif" font-size="24" font-weight="590" text-anchor="middle">
-    <text x="90" y="72">Request</text>
-    <text x="320" y="72">Availability</text>
-    <text x="550" y="72">Reservation</text>
+    <text x="90" y="98">Request</text>
+    <text x="320" y="98">Availability</text>
+    <text x="550" y="98">Reservation</text>
   </g>
 </svg>

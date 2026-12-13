@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="640" height="120" role="img" aria-labelledby="title desc">
+  <title id="title">PuroCode</title>
+  <desc id="desc">Web products and client software. A signal passes through connected software modules.</desc>
+  <style>
+    svg { --paper: #fff8f0; --line: #f0dcc4; --title: #542f1e; --text: #785a47; --ink: #a4522f; --soft: #f9ead9; --shine: #c66c40; }
+    .signal { opacity: 0; animation: handoff 3.4s ease-in-out .5s 1; }
+    @keyframes handoff {
+      0%, 12% { opacity: 0; transform: translateX(0); }
+      24% { opacity: 1; }
+      44%, 58% { transform: translateX(37px); }
+      82% { opacity: 1; transform: translateX(74px); }
+      100% { opacity: 0; transform: translateX(74px); }
+    }
+    @media (prefers-color-scheme: dark) {
+      svg { --paper: #2b201a; --line: #593d2d; --title: #fff1e4; --text: #dfc1ad; --ink: #f2b38f; --soft: #39291f; --shine: #ffd1a7; }
+    }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="638" height="118" rx="18" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="26" y="53" fill="var(--title)" font-size="36" font-weight="700">PuroCode</text>
+    <text x="27" y="86" fill="var(--text)" font-size="24">Web products &amp; client software</text>
+  </g>
+  <ellipse cx="507" cy="61" rx="63" ry="42" fill="var(--soft)"/>
+  <g fill="var(--paper)" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M471 60h74"/>
+    <rect x="458" y="48" width="26" height="24" rx="5"/>
+    <rect x="495" y="48" width="26" height="24" rx="5"/>
+    <rect x="532" y="48" width="26" height="24" rx="5"/>
+    <path d="M508 48V37m0 35v12m37-36V37m-74 35v12"/>
+    <path d="M600 60h17m-6-6 6 6-6 6" fill="none" stroke-width="2"/>
+  </g>
+  <circle class="signal" cx="471" cy="60" r="5" fill="var(--shine)"/>
+</svg>
