@@ -1,34 +1,42 @@
 # Diego Guzmán
 
-**Full-stack developer · Co-founder of [PuroCode](https://www.purocode.com/) · Concepción, Chile**
+**Full-stack software engineer and co-founder of [PuroCode](https://www.purocode.com/) in Chile**
 
-I build software around the work people already do. That has meant bringing sales and inventory together for an optical retailer, handling bookings and deposits for service businesses, and giving neighborhood associations a way to manage dues and treasury records.
+I build multi-tenant SaaS products and AI agents that work with business data. My work spans React interfaces, TypeScript APIs, PostgreSQL schemas, automated tests and deployment.
 
-I work across product requirements, data modeling, application development, and production support.
+## AI engineering and agentic development
 
-## Core stack
+In Puragenda, I built the orchestration layer for Puri, an assistant that uses the OpenAI API to answer questions about bookings, availability and revenue. Its 14 read-only tools enforce business and branch permissions.
+
+I also built an OAuth-protected Model Context Protocol (MCP) server and a custom skill for ChatGPT and Codex. An agent can prepare an appointment change, but the user must approve it in Puragenda before execution. Idempotency keys protect against duplicate bookings on retries.
+
+[Engineering case study](./work/puragenda.md) · [Public integration guide in Spanish](https://www.puragenda.cl/integraciones/chatgpt)
+
+## Technical skills
 
 <img src="./assets/core-stack.svg" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, and Docker" width="640">
+
+I also have knowledge of **Go (Golang)** and want to apply it to backend services for payment reconciliation.
 
 ## Selected work
 
 **[Óptica Stylo](./work/optica-stylo.md)**<br>
-Commerce, point of sale, inventory across branches, and clinical workflows in one platform.
+A three-branch retail platform with OpenAI-assisted prescription extraction and human review. [Source code](https://github.com/DiegoSalsa/OpticaStylo)
 
 **[Puragenda](./work/puragenda.md)** · [Live site](https://www.puragenda.cl/)<br>
-Online booking for service businesses, with deposits and calendar synchronization.
+Bookings, deposits, calendar synchronization and an AI assistant for service businesses.
 
 **[JuntAPP](./work/juntapp.md)** · [Live site](https://www.juntapp.cl/)<br>
-Member records, dues, and treasury tools for neighborhood associations.
+Membership, dues and treasury workflows with Mercado Pago reconciliation. [Source code](https://github.com/DiegoSalsa/JuntAPP)
 
 **[PuroCode](./work/purocode.md)** · [Company portfolio](https://www.purocode.com/)<br>
 Custom web software and e-commerce built and maintained for clients.
 
-## Engineering focus
+## Engineering practices
 
-- **Product workflows** — Reservations, point of sale, and back-office tools with external integrations.
-- **Data and access** — PostgreSQL, Prisma, Supabase, multi-tenant data models, and authorization.
-- **Delivery** — Docker, GitHub Actions, and automated tests for critical workflows.
+- I use Codex to implement changes and review code, then check critical behavior with automated regression tests.
+- I configure GitHub Actions to test application changes, audit dependencies and scan pull requests for secrets with Gitleaks.
+- In Óptica Stylo, I automated unit, integration and Playwright end-to-end tests. The Vercel build checks Prisma migrations before deployment. [Quality workflow](https://github.com/DiegoSalsa/OpticaStylo/blob/main/.github/workflows/quality.yml)
 
 In Puragenda, the booking service checks availability before it records a reservation.
 
