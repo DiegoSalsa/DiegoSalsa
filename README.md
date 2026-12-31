@@ -49,3 +49,7 @@ I defended my final project for the Computer Science and Informatics Engineering
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/diego-guzman-dev/) · [PuroCode](https://www.purocode.com/)
+
+## Portfolio rights
+
+Original portfolio content is published for reference. [All rights reserved](LICENSE).
